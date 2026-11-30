@@ -1,0 +1,15 @@
+$ python portfolio/compare_runs.py
+[
+  {
+    "case_id": "password-reset",
+    "status": "regressed",
+    "baseline_trace": "old",
+    "candidate_trace": "retry"
+  },
+  {
+    "case_id": "shipment",
+    "status": "missing",
+    "baseline_trace": "old-2",
+    "candidate_trace": null
+  }
+]
