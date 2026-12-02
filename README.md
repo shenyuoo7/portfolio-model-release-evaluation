@@ -2,22 +2,23 @@
 
 读取基线版与候选版的问答评测导出记录，为每道题生成版本对照结果。开发人员可从退化、调用失败或漏测的题号找到两次运行记录，决定重跑哪些用例。
 
-**[查看核心源码 · `compare_runs.py`](compare_runs.py)**
+## 系统源码
 
-## 快速运行
+系统采用 [langfuse](https://github.com/langfuse/langfuse/tree/97d34227406e8dc2631557deab449a4032a1762c) 的源码快照，点击下列目录或文件即可查看实现。
 
-在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+- [评估控制台](web)
+- [后台任务](worker)
+- [数据模型与公共组件](packages)
 
-```sh
-python compare_runs.py
-```
+[原工程构建与运行说明](README.upstream.md)
 
-## 验证范围
+## 本仓库扩展
 
-回放密码重置和物流查询两题。密码重置在新版先超时，重跑后较基线从 1 分降到 0 分，报告指向重跑记录。物流查询仅有基线记录，被列为漏测。
+**[查看核心源码 · `compare_runs.py`](project-extensions/portfolio-model-release-evaluation/compare_runs.py)**
 
-[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+[扩展说明、输入样例及运行步骤](project-extensions/portfolio-model-release-evaluation/README.md)。运行其中命令前，将当前目录切换到 `project-extensions/portfolio-model-release-evaluation`。
 
-## 接口与来源
+本快照收录社区版可再分发目录；企业授权目录另行授权。
 
-接口或数据格式参考 langfuse。[来源与对应版本](UPSTREAM.md)
+原工程的 GitHub Actions 配置保存在 `.github/upstream-workflows/`，可在本地查阅。
+
