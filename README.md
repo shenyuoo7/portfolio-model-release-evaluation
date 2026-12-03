@@ -17,8 +17,4 @@ python compare_runs.py
 
 - [查看核心源码 · compare_runs.py](project-extensions/portfolio-model-release-evaluation/compare_runs.py)
 - [评估控制台](web) · [后台任务](worker) · [数据模型与公共组件](packages)
-- [接口、输入格式与示例](project-extensions/portfolio-model-release-evaluation/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-Langfuse 提供问答评测与运行追踪。此处收录社区版代码。 [Langfuse 固定版本](https://github.com/langfuse/langfuse/tree/97d34227406e8dc2631557deab449a4032a1762c) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](project-extensions/portfolio-model-release-evaluation/IMPLEMENTATION.md) · [Langfuse 工程文档](README.upstream.md)
